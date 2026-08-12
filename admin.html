@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ku" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Owner Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+<div class="container header-inner">
+<a class="brand" href="index.html"><span class="mark">☕️</span><div><strong id="adminBrand"></strong><small data-a="sub"></small></div></a>
+<div class="langs">
+<button class="lang" data-lang="ku">کوردی</button><button class="lang" data-lang="ar">العربية</button><button class="lang" data-lang="en">English</button>
+<a class="btn" href="index.html" data-a="menu"></a><button class="btn" id="logout" data-a="logout"></button>
+</div>
+</div>
+</header>
+<main class="container admin-wrap">
+<section id="login" class="panel login">
+<span class="eyebrow" data-a="owner"></span><h1 data-a="loginTitle"></h1><p class="muted" data-a="loginText"></p>
+<div class="field"><label data-a="email"></label><input id="email" type="email"></div>
+<div class="field"><label data-a="password"></label><input id="password" type="password"></div>
+<button class="btn" id="loginBtn" data-a="login"></button><div class="error" id="err"></div><div class="demo muted" data-a="demo"></div>
+</section>
+<section id="dash" hidden>
+<div class="owner-card"><div class="toolbar-admin"><div><span class="eyebrow" data-a="ey"></span><h1 data-a="dashboard"></h1><p class="muted" data-a="dashText"></p></div><button class="btn" id="newItem" data-a="add"></button></div></div>
+<div class="stats"><div class="stat"><small data-a="totalItems"></small><strong id="totalItems">0</strong></div><div class="stat"><small data-a="categories"></small><strong id="totalCats">0</strong></div><div class="stat"><small data-a="status"></small><strong>✓</strong></div></div>
+<div class="admin-grid">
+<div>
+<section class="panel"><h2 data-a="itemsTitle"></h2><div id="list"></div></section>
+<section class="panel qr"><h2 data-a="qrTitle"></h2><p class="muted" data-a="qrText"></p><div id="qrcode"></div><button class="btn" id="print" data-a="print"></button></section>
+</div>
+<div>
+<section class="panel"><h2 data-a="settings"></h2>
+<div class="field"><label data-a="cafeName"></label><input id="sName"></div>
+<div class="field"><label data-a="tagKu"></label><input id="tagKu"></div><div class="field"><label data-a="tagAr"></label><input id="tagAr"></div><div class="field"><label data-a="tagEn"></label><input id="tagEn"></div>
+<div class="field"><label data-a="phone"></label><input id="sPhone"></div><div class="field"><label data-a="location"></label><input id="sLoc"></div>
+<button class="btn" id="saveSettings" data-a="save"></button></section>
+<section class="panel"><h2 data-a="finance"></h2><div class="field"><label data-a="month"></label><input id="month" type="month"></div>
+<div class="finance"><div class="money"><span data-a="revenue"></span><strong id="revenue">0 د.ع</strong></div><div class="money"><span data-a="expense"></span><strong id="expense">0 د.ع</strong></div><div class="money"><span data-a="profit"></span><strong id="profit">0 د.ع</strong></div></div>
+<div class="grid2"><div class="field"><label data-a="amountIn"></label><input id="amountIn" type="number" step=".01"></div><div class="field"><label data-a="amountOut"></label><input id="amountOut" type="number" step=".01"></div></div>
+<div class="grid2"><button class="btn" id="addIn" data-a="addIn"></button><button class="btn" id="addOut" data-a="addOut"></button></div><div id="txs" class="transactions"></div>
+</section></div></div>
+</section>
+</main>
+<div class="modal hidden" id="modal"><div class="modal-box">
+<div class="modal-head"><h2 data-a="editor"></h2><button class="x" id="close">×</button></div>
+<div class="grid2">
+<div class="field"><label data-a="nameKu"></label><input id="nameKu"></div><div class="field"><label data-a="nameAr"></label><input id="nameAr"></div><div class="field"><label data-a="nameEn"></label><input id="nameEn"></div><div class="field"><label data-a="price"></label><input id="price" type="number" step=".01"></div>
+<div class="field"><label data-a="category"></label><select id="category"><option value="shisha">shisha</option><option value="coffee">coffee</option><option value="food">food</option><option value="drinks">drinks</option><option value="desserts">desserts</option></select></div>
+<div class="field"><label data-a="image"></label><input id="image"></div></div>
+<div class="field"><label data-a="descKu"></label><textarea id="descKu"></textarea></div><div class="field"><label data-a="ingKu"></label><input id="ingKu" placeholder="ئێسپریسۆ, شیر, شەکر"></div>
+<div class="field"><label data-a="descAr"></label><textarea id="descAr"></textarea></div><div class="field"><label data-a="ingAr"></label><input id="ingAr" placeholder="إسبريسو, حليب, سكر"></div>
+<div class="field"><label data-a="descEn"></label><textarea id="descEn"></textarea></div><div class="field"><label data-a="ingEn"></label><input id="ingEn" placeholder="Espresso, Milk, Sugar"></div>
+<button class="btn" id="saveItem" data-a="saveItem"></button>
+</div></div>
+<script src="data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

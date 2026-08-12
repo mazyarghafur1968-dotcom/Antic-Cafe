@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Luna Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="splash" id="splash">
+    <div class="splash-content">
+      <div class="cup">☕️</div>
+      <h1 id="splashName">Luna Café</h1>
+      <p id="splashTag"></p>
+      <div class="loader"><i></i></div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="mark">☕️</span>
+        <div>
+          <strong id="brandName">Luna Café</strong>
+          <small id="brandSub"></small>
+        </div>
+      </a>
+      <div class="header-actions">
+        <button id="cartBtn" class="btn cart-btn">🛒 <span data-t="cart">سەبەتە</span> <b id="cartCount">0</b></button>
+        <div class="langs">
+          <button class="lang" data-lang="ku">کوردی</button>
+          <button class="lang" data-lang="ar">العربية</button>
+          <button class="lang" data-lang="en">English</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content container">
+      <span class="eyebrow" data-t="heroEy">بەخێربێیت</span>
+      <h1 id="heroName">Luna Café</h1>
+      <p id="heroTag"></p>
+      <div class="scroll" data-t="scroll">بۆ بینینی مینیو <span>↓</span></div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="toolbar">
+      <div>
+        <span class="eyebrow" data-t="menuEy">مینیوی ئێمە</span>
+        <h2 data-t="menuTitle">خواردن و خواردنەوە</h2>
+      </div>
+      <input id="search" class="search" type="search" aria-label="Search">
+    </div>
+
+    <div id="categories" class="categories"></div>
+    <section id="menu" class="menu-grid"></section>
+
+    <section class="contact">
+      <div>
+        <span class="eyebrow" data-t="contactEy">پەیوەندی</span>
+        <h2 id="contactName"></h2>
+      </div>
+      <div class="contact-links">
+        <a id="phone"></a>
+        <a id="location" target="_blank" rel="noopener"></a>
+        <a class="btn" href="admin.html" data-t="ownerArea">بەشی خاوەن</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="cart-panel hidden" id="cartPanel">
+    <div class="cart-box">
+      <button class="x" id="cartClose">×</button>
+      <span class="eyebrow" data-t="cart">سەبەتە</span>
+      <h2 data-t="order">داواکردن</h2>
+      <div id="cartItems"></div>
+      <div class="cart-total">
+        <span data-t="total">کۆی گشتی</span>
+        <strong id="cartTotal">0 د.ع</strong>
+      </div>
+      <button id="orderBtn" class="btn primary" data-t="order">داواکردن</button>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="foodModal">
+    <div class="modal-box food-detail">
+      <button class="x" id="foodClose">×</button>
+      <div id="foodModalContent"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
